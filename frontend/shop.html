@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Ondore’s collection of gadgets, electronics, fashion and everyday essentials.">
+  <title>Shop | Ondore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="style.css">
+</head>
+<body data-page="shop">
+  <header class="site-header" id="siteHeader"></header>
+  <main class="store-main">
+    <section class="page-banner"><div class="store-container"><span class="mini-eyebrow" style="color:#ffb194">Ondore shop</span><h1 class="store-title">A little easier to find. A lot nicer to use.</h1><p class="section-lede">Browse our current selection, save favourites, or open any product for more details.</p></div></section>
+    <section class="content-section"><div class="store-container">
+      <div class="shop-layout">
+        <aside class="filter-panel"><h2>Filter products</h2><div class="filter-group"><h3>Categories</h3><button class="filter-link is-active" type="button" data-filter-category="All">All products <span>17</span></button><button class="filter-link" type="button" data-filter-category="Gadgets">Gadgets <span>4</span></button><button class="filter-link" type="button" data-filter-category="Electronics">Electronics <span>6</span></button><button class="filter-link" type="button" data-filter-category="Fashion">Fashion <span>3</span></button><button class="filter-link" type="button" data-filter-category="Personal Care">Personal care <span>2</span></button><button class="filter-link" type="button" data-filter-category="Home">Home <span>1</span></button><button class="filter-link" type="button" data-filter-category="Sports">Sports <span>1</span></button></div><div class="filter-group"><h3>Shopping support</h3><p style="color:var(--slate);font-size:11px">Can’t see what you need? Use our custom sourcing service.</p><a class="store-btn store-btn--small" style="margin-top:12px" href="custom-sourcing.html">Request sourcing</a></div></aside>
+        <div><div class="shop-toolbar"><div><span class="mini-eyebrow">Current collection</span><p id="shopCount">17 items found</p></div><input class="sort-select" id="shopSearch" type="search" placeholder="Filter this page"></div><div class="product-grid-store" id="shopGrid"></div><div class="empty-state" id="shopNoResults" hidden><i class="fas fa-magnifying-glass"></i><h2>No exact match yet.</h2><p>Try another search term, or ask us to source the item.</p><a class="store-btn" href="custom-sourcing.html">Request sourcing</a></div></div>
+      </div>
+    </div></section>
+  </main>
+  <div id="siteFooter"></div><script src="script.js"></script>
+</body>
+</html>

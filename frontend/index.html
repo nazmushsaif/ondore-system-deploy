@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ondore — curated products, straightforward shopping and custom sourcing in Bangladesh.">
+  <title>Ondore | Shop better, source smarter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body data-page="home">
+
+  <header class="site-header" id="siteHeader"></header>
+
+  <main class="store-main">
+    <section class="hero home-slider" data-home-slider aria-label="Ondore highlights">
+      <div class="home-slider__slides">
+
+        <article class="home-slide home-slide--one is-active" data-hero-slide aria-hidden="false">
+          <div class="store-container hero-inner">
+            <div class="hero-content">
+              <span class="eyebrow">Everyday finds, thoughtfully chosen</span>
+              <h1>Find the little things that make every day <span class="shore-word">better.</span></h1>
+              <p class="hero-sub">Shop useful gadgets, fashion, home essentials and more—picked for real routines and easy to explore.</p>
+              <div class="hero-cta"><a class="btn btn-gold" href="shop.html">Shop now <i class="fas fa-arrow-right"></i></a><a class="btn btn-outline" href="categories.html">Browse categories</a></div>
+              <div class="hero-stats"><div><strong>36</strong><span>Everyday products</span></div><div><strong>11</strong><span>Browse categories</span></div><div><strong>1:1</strong><span>Helpful support</span></div></div>
+            </div>
+            <div class="hero-visual"><div class="home-slide__media"><img src="Photos/Hero1.png" alt="Curated fashion and lifestyle products"></div></div>
+          </div>
+        </article>
+
+        <article class="home-slide home-slide--two" data-hero-slide aria-hidden="true">
+          <div class="store-container hero-inner">
+            <div class="hero-content">
+              <span class="eyebrow">New looks, useful finds</span>
+              <h1>Fresh pieces for the way you <span class="shore-word">live.</span></h1>
+              <p class="hero-sub">From personal style to daily essentials, discover practical choices that fit your day without the usual searching.</p>
+              <div class="hero-cta"><a class="btn btn-gold" href="shop.html?category=Fashion">Explore fashion <i class="fas fa-arrow-right"></i></a><a class="btn btn-outline" href="shop.html">View all products</a></div>
+              <div class="hero-stats"><div><strong>Easy</strong><span>Product browsing</span></div><div><strong>Clear</strong><span>Price details</span></div><div><strong>Local</strong><span>Bangladesh support</span></div></div>
+            </div>
+            <div class="hero-visual"><div class="home-slide__media"><img src="Photos/Hero2.png" alt="Fashion collection on display"></div></div>
+          </div>
+        </article>
+
+        <article class="home-slide home-slide--three" data-hero-slide aria-hidden="true">
+          <div class="store-container hero-inner">
+            <div class="hero-content">
+              <span class="eyebrow">Looking for something specific?</span>
+              <h1>Tell us what you need. We’ll help <span class="shore-word">source it.</span></h1>
+              <p class="hero-sub">Share a product photo, name, model number or link. Our team will help clarify the next step for retail or wholesale needs.</p>
+              <div class="hero-cta"><a class="btn btn-gold" href="custom-sourcing.html">Request sourcing <i class="fas fa-arrow-right"></i></a><a class="btn btn-outline" href="contact.html">Talk to our team</a></div>
+              <div class="hero-stats"><div><strong>Photo</strong><span>Share a reference</span></div><div><strong>Link</strong><span>Send a product page</span></div><div><strong>Bulk</strong><span>Ask for quantity</span></div></div>
+            </div>
+            <div class="hero-visual"><div class="home-slide__media home-slide__media--trend"><img src="Photos/Hero3.png" alt="A collection of fashion and gadget products"></div></div>
+          </div>
+        </article>
+
+      </div>
+      
+      <div class="store-container home-slider__controls" aria-label="Hero slider controls"><button type="button" data-hero-prev aria-label="Show previous slide"><i class="fas fa-arrow-left"></i></button><div class="home-slider__dots"><button class="is-active" type="button" data-hero-dot="0" aria-label="Show slide 1"></button><button type="button" data-hero-dot="1" aria-label="Show slide 2"></button><button type="button" data-hero-dot="2" aria-label="Show slide 3"></button></div><button type="button" data-hero-next aria-label="Show next slide"><i class="fas fa-arrow-right"></i></button></div>
+    </section>
+
+    <section class="benefit-strip">
+      <div class="store-container benefit-grid">
+        <div class="benefit-item"><i class="fas fa-truck-fast" aria-hidden="true"></i><div><strong>Fast Delivery</strong><span>Simple delivery updates from order to arrival</span></div></div>
+        <div class="benefit-item"><i class="fas fa-lock" aria-hidden="true"></i><div><strong>Secure Payment</strong><span>Protected checkout details every time</span></div></div>
+        <div class="benefit-item"><i class="fas fa-medal" aria-hidden="true"></i><div><strong>Best Quality</strong><span>Useful products, picked with care</span></div></div>
+        <div class="benefit-item"><i class="fas fa-headset" aria-hidden="true"></i><div><strong>Customer Support</strong><span>Questions answered by real people</span></div></div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="store-container">
+        <div class="section-heading"><div><span class="mini-eyebrow">Browse by need</span><h2 class="section-title">Start with a category.</h2><p class="section-lede">More ways to find the products you need for work, home, style and everyday life.</p></div><a class="store-btn store-btn--outline" href="categories.html">All categories</a></div>
+        <div class="category-grid-store" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="content-section content-section--soft">
+      <div class="store-container">
+        <div class="section-heading"><div><span class="mini-eyebrow">Chosen for you</span><h2 class="section-title">Featured products.</h2><p class="section-lede">More customer favourites in one quick, easy-to-scan line.</p></div><div class="featured-heading-actions"><div class="featured-rail-controls" aria-label="Featured product controls"><button type="button" data-featured-prev aria-label="Previous products"><i class="fas fa-arrow-left"></i></button><button type="button" data-featured-next aria-label="Next products"><i class="fas fa-arrow-right"></i></button></div><a class="store-btn store-btn--dark" href="shop.html">View all products</a></div></div>
+        <div class="product-grid-store product-grid-store--compact" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="custom-sourcing">
+      <div class="store-container">
+        <div class="section-header"><span class="eyebrow">Custom product sourcing</span><h2>Found something you want but can’t see it here?</h2><p>Send the details you have. We make the request clearer before you decide what to do next.</p></div>
+        <div class="steps-grid"><article class="step"><span class="step-num">01</span><h3>Share the details</h3><p>Send a photo, product name, link, model number or a simple description.</p></article><article class="step"><span class="step-num">02</span><h3>We check options</h3><p>Our team looks into availability, quantity and details that affect the right choice.</p></article><article class="step"><span class="step-num">03</span><h3>Get a clear update</h3><p>We explain the useful options and the next step before you commit.</p></article><article class="step"><span class="step-num">04</span><h3>Order with confidence</h3><p>Move forward once the product and delivery details feel right for you.</p></article></div>
+        <div class="home-section-action"><a class="store-btn store-btn--dark" href="custom-sourcing.html">Start a sourcing request <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <section class="discount-banner-wrap">
+      <div class="store-container">
+        <a class="discount-banner rise-in" href="shop.html?category=Fashion">
+          <span class="discount-banner__stamp">UP TO<br><strong>25%</strong><br>OFF</span>
+          <span class="discount-banner__copy"><span class="mini-eyebrow">Limited-time everyday offer</span><strong>Fresh style, better value.</strong><span>Explore selected shoes, personal-care picks and more before the offer changes.</span></span>
+          <span class="discount-banner__action">Shop the offer <i class="fas fa-arrow-right"></i></span>
+          <i class="fas fa-tags discount-banner__art" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="why-us" id="why-ondore">
+      <div class="store-container why-us-inner">
+        <div class="why-us-content"><span class="eyebrow">Why Ondore</span><h2>Shopping should feel clear, not complicated.</h2><ul class="why-list"><li><span class="why-icon"><i class="fas fa-box"></i></span><div><h4>Useful, considered products</h4><p>We focus on products that make sense in real routines—not noise for the sake of it.</p></div></li><li><span class="why-icon"><i class="fas fa-comments"></i></span><div><h4>Clearer communication</h4><p>We help make availability, choices and next steps easier to understand.</p></div></li><li><span class="why-icon"><i class="fas fa-handshake"></i></span><div><h4>Support from real people</h4><p>Whether you are buying one item or sourcing in quantity, we start with what you need.</p></div></li></ul><div class="home-why-action"><a class="store-btn store-btn--dark" href="about.html">Learn about Ondore <i class="fas fa-arrow-right"></i></a></div></div>
+        <div class="why-us-visual"><div class="why-stat"><strong>36</strong><span>products ready to explore</span></div><div class="why-stat"><strong>11</strong><span>ways to browse your needs</span></div><div class="why-stat"><strong>1:1</strong><span>support for product questions</span></div><div class="why-stat"><strong>Retail + bulk</strong><span>options for personal and business needs</span></div></div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="customer-voice">
+      <div class="store-container"><div class="section-header"><span class="eyebrow">Customers’ voice</span><h2>Small details, good experiences.</h2><p>A few examples of the kind of clear, helpful shopping experience we aim to create.</p></div><div class="testimonial-grid"><article class="testimonial-card"><div class="stars">★★★★★</div><p class="quote">“I sent a product photo and got a simple, helpful explanation of the options. It made choosing much easier.”</p><div class="testimonial-author"><span class="author-avatar">R</span><div><div class="author-name">Rafia S.</div><div class="author-role">Custom sourcing customer</div></div></div></article><article class="testimonial-card"><div class="stars">★★★★★</div><p class="quote">“The category layout is easy to use, and I could quickly compare a few useful products for my desk setup.”</p><div class="testimonial-author"><span class="author-avatar">M</span><div><div class="author-name">Mahir A.</div><div class="author-role">Everyday shopper</div></div></div></article><article class="testimonial-card"><div class="stars">★★★★★</div><p class="quote">“Clear communication is what I needed for a small quantity request. The process felt uncomplicated.”</p><div class="testimonial-author"><span class="author-avatar">S</span><div><div class="author-name">Samiha R.</div><div class="author-role">Small business buyer</div></div></div></article></div><div class="home-section-action"><a class="store-btn store-btn--dark" href="contact.html">Talk to the team <i class="fas fa-arrow-right"></i></a></div></div>
+    </section>
+
+    <section class="home-contact" id="home-contact">
+      <div class="store-container home-contact__grid">
+        <div class="home-contact__details"><span class="eyebrow">Contact Ondore</span><h2>Need help with a product?</h2><p>Choose the easiest way to reach us. We are here for product questions, bulk orders and custom sourcing.</p><div class="home-contact__methods"><a href="https://wa.me/8801952885844"><i class="fab fa-whatsapp"></i><span><strong>WhatsApp</strong><small>+880 1952 885844</small></span></a><a href="tel:+8801952885844"><i class="fas fa-phone"></i><span><strong>Call us</strong><small>+880 1952 885844</small></span></a><a href="mailto:ondore.official@gmail.com"><i class="fas fa-envelope"></i><span><strong>Email</strong><small>ondore.official@gmail.com</small></span></a><div><i class="fas fa-location-dot"></i><span><strong>Location</strong><small>Pabna, Bangladesh</small></span></div></div></div>
+        <aside class="home-contact__team"><span class="eyebrow">The people behind the replies</span><h2>Meet the team.</h2><p>Four friendly points of contact for product help, sourcing and customer care.</p><div class="team-stack"><article class="team-card"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="Portrait of Nabila Rahman"><span><strong>Nabila Rahman</strong><span>Customer care lead</span></span></article><article class="team-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="Portrait of Tanvir Hasan"><span><strong>Tanvir Hasan</strong><span>Product &amp; sourcing</span></span></article><article class="team-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="Portrait of Shanta Islam"><span><strong>Shanta Islam</strong><span>Order coordination</span></span></article><article class="team-card"><img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="Portrait of Rafi Ahmed"><span><strong>Rafi Ahmed</strong><span>Wholesale support</span></span></article></div><a class="home-contact__team-link" href="contact.html">Contact the full team <i class="fas fa-arrow-right"></i></a></aside>
+      </div>
+    </section>
+  </main>
+  <div id="siteFooter"></div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
