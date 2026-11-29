@@ -2765,6 +2765,17 @@ body.dark-mode .category-card-store strong, body.dark-mode .order-record strong,
 body.dark-mode .category-card-store span span, body.dark-mode .order-record small, body.dark-mode .admin-panel__heading p, body.dark-mode .admin-stats span, body.dark-mode .admin-order span, body.dark-mode .admin-empty { color: #acc0d0; }
 body.dark-mode .featured-rail-controls button, body.dark-mode .form-field select, body.dark-mode .admin-category-form input, body.dark-mode .table-action, body.dark-mode .admin-order select { border-color: #345069; color: #edf5fb; background: #0b1c2d; }
 body.dark-mode .admin-topbar .store-btn--outline { border-color: #edf5fb; color: #edf5fb; }
+body.dark-mode .hero, body.dark-mode .hero-slider, body.dark-mode .page-hero { background: #081625; color: #edf5fb; }
+body.dark-mode .hero-highlights { background: #0d1e31; border-color: #294257; }
+body.dark-mode .hero-highlights span, body.dark-mode .page-hero p, body.dark-mode .breadcrumb, body.dark-mode .breadcrumb a { color: #acc0d0; }
+body.dark-mode .page-hero h1, body.dark-mode .why-list h3, body.dark-mode .step h3, body.dark-mode .testimonial-card strong, body.dark-mode .cart-item__title, body.dark-mode .form-field label, body.dark-mode .filter-panel h3, body.dark-mode .filter-panel label { color: #edf5fb; }
+body.dark-mode .step p, body.dark-mode .testimonial-card p, body.dark-mode .faq-row p, body.dark-mode .summary-row, body.dark-mode .policy-nav a { color: #acc0d0; }
+body.dark-mode .cart-item, body.dark-mode .summary-row--total, body.dark-mode .account-person { border-color: #2a435b; }
+body.dark-mode .qty-control, body.dark-mode .qty-control button, body.dark-mode .filter-chip { border-color: #345069; background: #0b1c2d; color: #edf5fb; }
+body.dark-mode .filter-chip.is-active { background: #f2f7fb; color: #0b2440; border-color: #f2f7fb; }
+body.dark-mode .site-footer { background: #06111d; border-top: 1px solid #1e354d; color: #acc0d0; }
+body.dark-mode .site-footer h3, body.dark-mode .site-footer strong { color: #edf5fb; }
+body.dark-mode .site-footer a { color: #b9cde0; }
 
 @media (max-width: 1050px) {
   .admin-grid { grid-template-columns: 1fr; }
